@@ -59,3 +59,12 @@ function SearchBar() {
     </form>
   );
 }
+
+export default function FilterableProductTable({ products }) {
+  return (
+    <div>
+      <SearchBar />
+      <ProductTable products={products} />
+    </div>
+  );
+}
